@@ -4,8 +4,6 @@
 
 #### **Overview**
 
-
-
 This project demonstrates the implementation of a Security Information and Event Management (SIEM) system using Wazuh to monitor endpoint activity, detect suspicious behavior, and simulate cyber attack scenarios.
 
 
